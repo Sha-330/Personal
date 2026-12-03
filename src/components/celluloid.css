@@ -1,0 +1,60 @@
+/* The treatment is confined to the reel. Original image files stay editable. */
+.film {
+  isolation: isolate;
+}
+
+.film .strip img {
+  filter: grayscale(1) sepia(.32) contrast(1.08) brightness(.99);
+}
+
+.film::before,
+.film::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.film::before {
+  background:
+    radial-gradient(ellipse, transparent 42%, rgb(40 23 9 / 24%) 100%),
+    linear-gradient(105deg, rgb(252 176 92 / 6%), transparent 45%),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.82' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3CfeComponentTransfer%3E%3CfeFuncA type='linear' slope='.26'/%3E%3C/feComponentTransfer%3E%3C/filter%3E%3Cpath fill='%23fff' filter='url(%23n)' d='M0 0h160v160H0z'/%3E%3C/svg%3E");
+  animation: grain-shift .72s steps(1, end) infinite;
+}
+
+.film::after {
+  opacity: 0;
+  background:
+    linear-gradient(90deg, transparent 38%, #fff0ce 38% calc(38% + 1px), transparent calc(38% + 1px)),
+    radial-gradient(circle at 72% 35%, #fff 1px, transparent 2px),
+    radial-gradient(circle at 18% 61%, #fff 1px, transparent 2px);
+  animation: film-dust 6.25s steps(1, end) infinite;
+}
+
+.film .film-controls, .film .film-error, .film > .pause {
+  z-index: 2;
+}
+
+.film[data-paused="true"]::before, .film[data-paused="true"]::after {
+  animation-play-state: paused;
+}
+
+@keyframes grain-shift {
+  0%, 100% { background-position: center, center, 0 0; opacity: .92; }
+  25% { background-position: center, center, 41px 73px; opacity: .88; }
+  50% { background-position: center, center, 82px 19px; opacity: .97; }
+  75% { background-position: center, center, 12px 111px; opacity: .9; }
+}
+
+@keyframes film-dust {
+  0%, 24%, 76%, 100% { opacity: 0; }
+  21% { opacity: .19; transform: translateX(0); }
+  23% { opacity: .09; transform: translateX(1px); }
+  74% { opacity: .15; transform: translateX(20%); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .film::before, .film::after { animation: none; }
+}

@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light dark" />
+    <title>__META_TITLE__</title>
+    <meta name="description" content="__META_DESCRIPTION__" />
+    <meta name="author" content="__META_AUTHOR__" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="__META_TITLE__" />
+    <meta property="og:description" content="__META_DESCRIPTION__" />
+    <meta property="og:image" content="__META_IMAGE__" />
+    <meta property="og:url" content="__META_URL__" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="%BASE_URL%favicon.svg" />
+    <link rel="preload" as="image" href="%BASE_URL%images/Loadingscreen.webp" />
+    <script>
+      try {
+        document.documentElement.dataset.theme = localStorage.getItem('proof-theme') ||
+          (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light')
+      } catch {}
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

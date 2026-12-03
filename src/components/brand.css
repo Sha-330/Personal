@@ -1,0 +1,9 @@
+.brand > i[aria-hidden="true"] {
+  width: auto;
+  min-width: 3.45rem;
+  padding-inline: .33rem;
+  flex-shrink: 0;
+  white-space: nowrap;
+  font: bold 1rem/1 Consolas, monospace;
+  letter-spacing: -.055em;
+}
