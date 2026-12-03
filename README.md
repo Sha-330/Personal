@@ -1,53 +1,25 @@
-# Ajmal Shan. P — Proof Sheet
+# Ajmal Shan. P — Portfolio
 
-A responsive photography-inspired portfolio built with React 18, Vite, Tailwind CSS 3, Framer Motion and Lucide. Images and the heading font are served locally.
+Open `dist/index.html` in a browser, or serve the `dist` folder with any static web server. There is no build step. For Vercel, choose Other as the framework and set the output directory to `dist`.
 
-## Run locally
+## Editing the site
 
-Use Node.js 22 LTS with npm. Extract the ZIP, open the directory that contains package.json, and run:
+- Update the introduction, experience, education and contact links in `dist/index.html`.
+- Edit the project list in `dist/app.js`. The first four entries appear initially. Each entry includes an image name, title, category, technology list, description, GitHub repository name and background color.
+- Keep the résumé and project images in `dist/assets`.
+- The computer and staircase use ordinary keyboard-accessible links. Their clickable outlines and label positions are percentages in `dist/style.css`. If you replace the mountain illustration, update the two polygons and marker positions there.
+- The portfolio includes seven selected projects from https://ajmalshan-p.vercel.app/ and links to the GitHub profile for more work. The portrait, screenshots, résumé and career details came from that portfolio.
+- Before public release, check your résumé, contact links and project descriptions. The WhatsApp link includes the number from your existing site.
 
-```sh
-npm install
-npm run dev
-```
+## Artwork
 
-Open the local address printed by Vite. To make and inspect the deployable site:
+The island and sky were created with the built-in image generation tool and encoded as WebP for delivery. The original prompts follow.
 
-```sh
-npm run build
-npm run preview
-```
+### Mountain workspace
 
-Vite writes the static site to `dist/`. Use `npm ci` when you want the exact versions in the included lockfile.
+Use case: illustration-story. Create a premium art-directed 3D hero illustration asset for an interactive personal portfolio, isolated on a TRANSPARENT background. Artwork ONLY. No website, no headings, no labels, no arrows, no text, no border, no backdrop, no sky plane. Landscape 3:2. One complete floating miniature mountain island containing a retro programmer's workspace, viewed in three-quarter perspective from slightly above the front. The island is an irregular broad oval chunk of layered fractured slate rock, tapering underneath like a small floating piece of terrain, with lush detailed bright green moss and meadow grass on top, little clusters of tiny white daisies, boulders and a handful of beautifully modeled alpine evergreen pine trees of different heights. A tiny stream cascades as a short turquoise waterfall off the front right edge. Dynamic asymmetrical silhouette, strong tactile dimensionality, gorgeous sunny outdoor lighting from upper left, ambient occlusion, sharp, high-end physical maquette, rich natural materials and colors, joyful sense of discovery.
+The unmistakable main focal object, near the center slightly to the right, is a GIANT vintage warm ivory 1980s desktop Macintosh-like chunky CRT computer with a curved dark midnight navy glass screen, displaying only a big friendly mint pixel smiley face (two vertical pixel eyes and a curved upturned pixel smile). No writing. Small floppy slot, vents and a tiny orange power button on the cream housing. Cream mechanical keyboard with an orange escape key directly in front, wired cream mouse. The monitor must be huge, facing the viewer turned slightly toward the left. The other crucial interaction target is a conspicuous wide vivid vermilion-orange outdoor staircase of about ten solid separate chunky steps that climbs diagonally up from the lower LEFT front rock ledge to the computer terrace. Entire stair flight unobscured and easily clickable. No railings. On the right of the computer, a smaller but recognizable vintage black and silver twin reel movie camera on a wooden tripod aimed slightly left, and a little orange camping mug. A couple tall pines frame the rear left and rear right. Behind the computer a small range of rugged faceted gray mountain peaks with patches of snow on top, evoking the Himalayas, integrated into this same island. Arrange everything into a single cohesive panorama. The computer and orange stairs must be very prominent and separated. Keep a clean readable silhouette. Floating, no ground, no cast shadow outside the object. Fit the complete object inside frame with a thin transparent margin on each side, nothing cropped. No humans, extra islands, clouds, other electronics, signage, text or logos.
 
-## Deploy to Vercel
+### Sky
 
-From the same directory, run:
-
-```sh
-npx vercel@latest login
-npx vercel@latest --prod
-```
-
-Accept the detected Vite settings. For Git-based deployment, commit the extracted files at the root of your GitHub repository, import that repository in Vercel and select Deploy. Vite uses `npm run build` and `dist/`. No environment variables are required. The included vercel.json handles SPA rewrites.
-
-## Edit your portfolio
-
-Keep personal content in `src/data/portfolio.js`. Edit that file to update your bio, rotating roles, skills, education, awards, career entries, projects, social links and contact address. Each project has an image, a description, technologies, a repository URL and an optional demo URL.
-
-- The film strip uses the images in `profile.portraits`. Add a photo under `public/images/portraits/` and add its public-relative path to the array. The strip repeats two identical groups for a seamless loop. The pause button pauses the film and role animation. With reduced motion enabled, the strip starts paused. Press Play on the strip to animate the photos. The role text stays still.
-- The contact form opens an addressed draft by default. The visitor sends it using their email app. To enable direct delivery, create a Formspree form, verify your destination email, and set `profile.formEndpoint` to the assigned URL, for example `https://formspree.io/f/YOUR_FORM_ID`. This public endpoint needs no secret. Test delivery in your inbox after connecting it.
-- The original ZIP has no résumé. To enable Download résumé, put the PDF in `public/` and set `profile.resume` to its filename.
-- The nine repeated demo URLs from the original project remain in `originalDemo`. Enter each confirmed project-specific address in `demo` to display a Live demo button. All eleven repository links are available.
-- Update `profile.siteUrl` if the production domain changes. Keep its trailing slash. SEO and social cards are generated from the data file during the build.
-- Asset paths are relative to the Vite base. For GitHub Pages, set `base` in vite.config.js to `'/YOUR_REPOSITORY/'`, set `siteUrl` to the deployed Pages URL, build, and publish the contents of `dist/` using a Pages workflow.
-
-## Film soundtrack
-
-The reel includes an original 12.5-second ambient instrumental. Sound starts after a visitor chooses **Play** or **Sound on**. Pausing the reel pauses the track, and resuming continues it. **Mute** leaves the reel moving.
-
-Replace `public/audio/soundtrack.wav` with your own WAV to keep the same filename. For an MP3 or another browser-supported recording, put the file under `public/audio/` and change `profile.soundtrack` in `src/data/portfolio.js` to its path, for example `audio/my-song.mp3`. An empty string disables the soundtrack and hides its control. Rebuild and redeploy after changing the music on a published site.
-
-## Loadingscreen
-
-Opening the home page reveals a Himalayan sunrise through a widening aperture. The white intro lasts 2.5 seconds and its line tracks the animation. Skip or Escape opens the portfolio immediately. With reduced motion, select Play aperture to enable the reveal in this browser. You can also open the home URL with ?aperture=on to enable it or ?aperture=auto to follow system preferences again. Direct links to portfolio sections bypass the intro. Replace public/images/Loadingscreen.webp to change the landscape.
+Use case: illustration-story. Create a panoramic cinematic sky BACKGROUND PLATE for a mountain adventurer's portfolio website. Wide landscape 2:1. A very spacious luminous pastel powder blue daytime sky, smoothly shading from clear light sky blue at the top to pale milky blue haze near the horizon. Sparse soft white cumulus clouds only near the far left and far right edges. The central 75% of the frame is open blue sky with ample clean negative space. At the VERY BOTTOM, occupying only the lowest 14 percent of the frame, layers of hazy distant alpine mountain ridgelines in muted misty blue, fading into atmosphere, a few snowy tips, valleys near the center. The far mountains are very pale and low contrast. A serene, airy, bright travel photograph with a slightly dreamy softness, suitable behind a foreground 3D illustration and legible dark typography. No foreground, no floating island, no buildings, no trees in foreground, no objects, no people, no text or graphic elements, no sun disk. Keep the entire upper and middle area light blue, calm and nearly empty.
