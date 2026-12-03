@@ -42,7 +42,7 @@ export const profile = {
     "images/portraits/IMG_farewell.jpg",
     "images/portraits/profcon_single.jpeg"
   ],
-  "resume": "",
+  "resume": "Ajmal_Shan_P_Resume.pdf",
   "email": "shan.ajmalp@gmail.com",
   "formEndpoint": "",
   "socials": {
