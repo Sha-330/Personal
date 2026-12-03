@@ -1,10 +1,10 @@
 // Project entries are shared by the gallery and its accessible detail dialog.
 const projects = [
+  ['hira','HIRA','Machine learning','Python · CNN · JavaScript','Health Index & Result Analyzer is a student prototype that explores how to organize and interpret text reports and medical images together. It is an experimental project and has no clinical role.','HIRA','#cce9e9'],
   ['plant','Plant Disease Identifier','Machine learning','Python · Flask · Random forest','A web app for gardeners. Upload a leaf photo and a random forest model suggests a possible plant disease.','Plant-disease-detection-using-leaf','#cde9d3'],
   ['movie','Movie Recommender','Web application','React · Tailwind CSS · Flask · Python','A film and series finder that takes your mood and preferences into account. The React interface sends your choices to a recommendation model through Flask.','Movie_reccommender','#dcd7f7'],
   ['holo','HOLOMOVER','Computer vision','Python · OpenCV · MediaPipe','I worked with senior students on this gesture-controlled system for our 2023 college tech fest. It lets people control presentations and games with hand movements.','HOLOMOVER','#ffdfc6'],
   ['meet','Google Meet Clone','Real-time web','JavaScript · WebRTC · Socket.IO','A video conferencing project that lets people create or join meetings in a browser. It uses WebRTC for media and Socket.IO to coordinate connections.','Google-Meet-Clone-','#c9e6f6'],
-  ['hira','HIRA','Machine learning','Python · CNN · JavaScript','Health Index & Result Analyzer is a student prototype that explores how to organize and interpret text reports and medical images together. It is an experimental project and has no clinical role.','HIRA','#cce9e9'],
   ['kpa','Kerala Political Analysis','Data analysis','Python · Sentiment analysis · Data visualization','A tool for exploring Kerala politics through regional news. It organizes coverage, visualizes sentiment over time and supports questions in natural language.','KPA','#f1e4c2'],
   ['mood','Depression Detection','Machine learning','Python · Flask · CNN · VGG16','An experimental study of emotion classification using decision trees and neural networks. Facial expressions alone cannot establish a depression diagnosis.','Deppression-Detection-Model','#e2dff4']
 ];
